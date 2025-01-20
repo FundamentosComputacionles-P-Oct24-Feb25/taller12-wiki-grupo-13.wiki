@@ -1,2 +1,2 @@
-![image](https://github.com/user-attachments/assets/23f57047-4852-4ee4-84b0-bf3b97c44c07)
+![image](https://github.com/user-attachments/assets/61225edb-96b1-48cb-82bc-fc2219843e9e)
 ## Antonio Ojeda, Javier Viñan
